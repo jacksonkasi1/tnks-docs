@@ -36,9 +36,7 @@ export function generateRssFeed(): string {
       id: page.url,
       link: `${SITE_URL}${page.url}`,
       description: page.data.description,
-      date: page.data.exports.lastModified
-        ? new Date(page.data.exports.lastModified)
-        : new Date(),
+      date: new Date(),
     });
   }
 

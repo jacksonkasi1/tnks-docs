@@ -6,9 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint",
-    "lint:links": "bun ./scripts/lint.ts",
-    "export-pdf": "bun ./scripts/export-pdf.ts"
+    "lint": "eslint"
   },
   "dependencies": {
     "@radix-ui/react-collapsible": "^1.1.12",

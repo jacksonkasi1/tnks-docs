@@ -1,36 +1,130 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📚 tnks-data-table Documentation
 
-## Getting Started
+Comprehensive documentation for the **tnks-data-table** component - A highly configurable and feature-rich data table built with Shadcn UI and TanStack Table.
 
-First, run the development server:
+## 🔗 Project Links
+
+- **🏠 Main Repository:** [github.com/jacksonkasi1/tnks-data-table](https://github.com/jacksonkasi1/tnks-data-table)
+- **🚀 Live Demo:** [tnks-data-table.vercel.app](https://tnks-data-table.vercel.app)
+- **📦 Shadcn Registry:** [tnks-data-table.vercel.app/r/data-table.json](https://tnks-data-table.vercel.app/r/data-table.json)
+
+---
+
+## 📖 About This Documentation
+
+This repository contains the complete documentation for the tnks-data-table component, built with [Fumadocs](https://fumadocs.vercel.app/) - a modern documentation framework.
+
+### What's Included
+
+- **Getting Started** - Installation, setup, and quick start guides
+- **API Reference** - Complete prop documentation and type definitions
+- **Guides** - Best practices, server implementation, and troubleshooting
+- **Configuration** - Case format support, URL state management, and table customization
+- **Core Concepts** - Data flow, state management, and performance optimization
+- **Features** - Subrows (3 modes), data export, row selection, and more
+- **Examples** - Orders, Bookings, and Tickets implementations
+
+---
+
+## 🚀 Quick Start
+
+### Installation
 
 ```bash
-npm run dev
+# Clone the repository
+git clone https://github.com/jacksonkasi1/tnks-docs.git
+cd tnks-docs
+
+# Install dependencies
+bun install
 # or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Development
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+# Run the development server
+bun dev
+# or
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Open [http://localhost:3000](http://localhost:3000) in your browser to see the documentation.
 
-## Learn More
+### Build
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+# Build for production
+bun run build
+# or
+npm run build
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# Start production server
+bun start
+# or
+npm start
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 🛠️ Tech Stack
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **Framework:** [Next.js 16](https://nextjs.org)
+- **Documentation:** [Fumadocs](https://fumadocs.vercel.app/)
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+- **UI Components:** [Radix UI](https://www.radix-ui.com/)
+- **Language:** TypeScript
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 📁 Project Structure
+
+```
+tnks-docs/
+├── content/              # MDX documentation files
+│   ├── 01-getting-started/
+│   ├── 02-guides/
+│   ├── 03-api/
+│   ├── 04-configuration/
+│   ├── 05-core-concepts/
+│   ├── 06-examples/
+│   └── 07-features/
+├── src/
+│   ├── app/             # Next.js app directory
+│   ├── components/      # Documentation UI components
+│   └── lib/             # Utilities and helpers
+├── public/              # Static assets
+└── scripts/             # Build and lint scripts
+```
+
+---
+
+## 🤝 Contributing
+
+Contributions to improve the documentation are welcome!
+
+1. Fork this repository
+2. Create a new branch (`git checkout -b improve-docs`)
+3. Make your changes
+4. Commit your changes (`git commit -am 'docs: improve installation guide'`)
+5. Push to the branch (`git push origin improve-docs`)
+6. Open a Pull Request
+
+---
+
+## 📝 License
+
+This documentation is part of the tnks-data-table project and shares the same MIT license.
+
+---
+
+## 🙏 Acknowledgments
+
+- Built with [Fumadocs](https://fumadocs.vercel.app/)
+- Powered by [Next.js](https://nextjs.org)
+- Created by [Jackson Kasi](https://github.com/jacksonkasi1)
+
+---
+
+**For the main data table component, visit:** [github.com/jacksonkasi1/tnks-data-table](https://github.com/jacksonkasi1/tnks-data-table)
